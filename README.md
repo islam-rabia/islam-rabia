@@ -2,7 +2,7 @@
 **Front-End Developer(ReactJs | NextJs)**  
 
 📍 **Cairo, Egypt** | 📞 **+201152341782** | 📧 **[islamrabea823@gmail.com](mailto:islamrabea823@gmail.com)**  
-🔗 [**GitHub**](https://github.com/islam-rabia?tab=repositories) | [**LinkedIn**](https://www.linkedin.com/in/islam-rabea-ibrahim-14bab42a2)  [**Download My CV**](https://docs.google.com/document/d/1rg0_Ydhu07RiOT4eG5iub5O4oKspY1dm0r5ZdLnoGCs/edit?usp=drive_link)  
+🔗 [**GitHub**](https://github.com/islam-rabia?tab=repositories) | [**LinkedIn**](https://www.linkedin.com/in/islam-rabea-ibrahim-14bab42a2)  [**Download My CV**](https://drive.google.com/file/d/1xxzNC1SR5SAcyTRWnvrPGH1J3XH4Lfb_/view?usp=drive_link)  
 
 ---
 
